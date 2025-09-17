@@ -7,6 +7,7 @@ public class Addition {
 		
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter the first two data");
+                System.out.println("Changing the code bit");
 		int a = sc.nextInt();
 		//int b = sc.nextdouble();
 		
